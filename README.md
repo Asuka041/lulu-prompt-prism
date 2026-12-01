@@ -1,4 +1,4 @@
-# LuLu棱镜提示词转换器 (LuLu PromptPrism)
+# Lulu棱镜提示词转换器 (Lulu PromptPrism)
 
 从[中文使用手册](USAGE.md)开始，按场景选择粘贴版、填写角色块，或对照原图和成品局部修词。
 
